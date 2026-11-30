@@ -53,10 +53,9 @@ Here are some of the projects I've developed
 while exploring Artificial Intelligence,
 Machine Learning, and Python.
 
-### 🖼️ 1. Image Classification
+### 🖼️ [1. Image Classification](https://github.com/ahadafaqih/Image-Classification)
 An image classification project exploring
 computer vision and image recognition techniques.
-### 🖼️ [1. Image Classification](https://github.com/ahadafaqih/Image-Classification)
 
 **Focus:** Computer Vision | Image Classification
 
