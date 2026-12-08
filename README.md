@@ -1,160 +1,110 @@
-# Hi, I'm Ahad! 👋
 
-### 🎓 BSc Artificial Intelligence Student
-**Umm Al-Qura University | Saudi Arabia 🇸🇦**
+<div align="center">
 
-I'm an Artificial Intelligence undergraduate passionate about
-building intelligent systems and solving real-world problems
-through technology.
+# Ahad Ibrahim AlFaqih
 
-My interests include:
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning & Computer Vision
-- 💻 Software Engineering & Python Development
-- 📊 Data Science & Predictive Analytics
+### Artificial Intelligence Undergraduate | Aspiring Generative AI Engineer
 
-🎯 **Career Goal:** Become an AI Engineer and grow into
-a leadership role in Artificial Intelligence.
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6D28D9?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-4338CA?style=for-the-badge)
+![Saudi Arabia](https://img.shields.io/badge/Saudi_Arabia-064E3B?style=for-the-badge)
 
-## 🛠️ Technical Skills
+*Engineering today. Innovating tomorrow.*
 
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🤖 Artificial Intelligence & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6A5ACD?style=for-the-badge)
-
-### 📊 Data Science & Libraries
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-
-### 🗄️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ⚙️ Development Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-## 📚 Currently Learning
-- Artificial Intelligence
-- Database Systems
-- Computer Organization & Architecture
-- Data Analysis
-
-## 🚀 Featured Projects
-
-Welcome to my AI and Data Science portfolio!
-Here are some of the projects I've developed
-while exploring Artificial Intelligence,
-Machine Learning, and Python.
-
-### 🖼️ [1. Image Classification](https://github.com/ahadafaqih/Image-Classification)
-An image classification project exploring
-computer vision and image recognition techniques.
-
-**Focus:** Computer Vision | Image Classification
-
-### 🏠 2. House Price Prediction
-A predictive modeling project exploring how
-property features relate to housing prices.
-
-**Focus:** Machine Learning | Regression
-
-### 🎬 3. Movie Recommendation System
-A recommendation system project exploring
-methods for suggesting movies based on user preferences.
-
-**Focus:** Recommendation Systems | Python
-
-### 💬 4. Sentiment Analysis
-A natural language processing project exploring
-the classification of text sentiment.
-
-**Focus:** NLP | Text Classification
-
-### 📊 5. Student Grades Analysis
-A data analysis project investigating academic
-performance and patterns in student grades.
-
-**Focus:** Data Analysis | Python
-
-### ⏱️ 6. Study Time Predictor
-A predictive analytics project exploring the
-relationship between study habits and outcomes.
-
-**Focus:** Predictive Analytics | Machine Learning
+</div>
 
 ---
 
-### 🎯 My Development Focus
+## About Me
 
-I am continuously improving my technical skills
-through academic coursework, independent projects,
-and practical applications of Artificial Intelligence.
+Artificial Intelligence undergraduate at Umm Al-Qura University, Saudi Arabia, with a growing specialization in Generative AI, Large Language Models, Machine Learning, and intelligent software systems.
 
-Selected projects are pinned below.
-## Tools
-Python | Pandas | Scikit-learn | TensorFlow
+Passionate about transforming AI concepts into practical, responsible, and impactful solutions.
 
-## 🧠 AI Tools
-![Python](https://img.shields.io/badge/Python-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-black?logo=pandas)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-orange?logo=scikit-learn)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow)
-
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahadfaqih&show_icons=true&theme=tokyonight)
-
-## 💻 Most Used Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahadfaqih&layout=compact&theme=tokyonight)
-
-
-## 🌱 Currently Learning
-- Machine Learning fundamentals
-- Python for AI
-- Data analysis with Pandas
-- Building beginner AI projects
-
-  
-## 🔥 GitHub Streak
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ahadfaqih)
-
-## 🐍 Contribution Snake
-
-![snake](https://raw.githubusercontent.com/ahadfaqih/ahadfaqih/output/github-contribution-grid-snake.svg)
+- B.Sc. in Artificial Intelligence | Expected graduation: 2029
+- Student Member of the Artificial Intelligence Association (AIA)
+- Interested in local LLM inference, prompt engineering, and AI application development
 
 ---
 
-## 🌐 Connect With Me
+## Flagship Project
 
-I'm always interested in learning, collaborating,
-and exploring opportunities in Artificial Intelligence.
+### StudyAI v1.1 — Intelligent Academic Assistant
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/ahad-alfaqih-56363043b?utm_source=share_via&utm_content=profile&utm_medium=member_ios))
+**Learn smarter. Study better.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahadafaqih)
+A bilingual, privacy-focused Generative AI academic assistant developed as part of the KAUST Academy AI Specialization open-ended project.
 
-📍 Makkah, Saudi Arabia
+#### Key Features
 
-🎓 BSc Artificial Intelligence Student
-at Umm Al-Qura University
+- English and Arabic summarization
+- AI-generated quizzes
+- Flashcard generation
+- AI-powered academic tutoring
+- PDF and TXT document processing
+- Local LLM inference
+- Downloadable study materials
+
+#### Technology Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen2.5_3B-7C3AED?style=flat-square)
+
+[Explore StudyAI](https://github.com/ahadfaqih/StudyAI)
 
 ---
 
+## Technical Skills
 
-## 📊 GitHub Statistics
+| Domain | Technologies |
+|---|---|
+| Programming | Python, Java, MIPS Assembly |
+| Generative AI | LLMs, Ollama, Prompt Engineering |
+| Machine Learning | TensorFlow, Classification |
+| Databases | SQL, MySQL |
+| Application Development | Streamlit, HTML, REST APIs |
+| Development Tools | Git, GitHub |
 
-![Ahad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahadfaqih&show_icons=true&theme=tokyonight)
+---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahadfaqih&layout=compact&theme=tokyonight)
+## Selected Projects
 
+| Project | Domain |
+|---|---|
+| [StudyAI](https://github.com/ahadfaqih/StudyAI) | Generative AI |
+| [Image Classification](https://github.com/ahadfaqih/Image-Classification) | Computer Vision |
+| [Sentiment Analysis](https://github.com/ahadfaqih/Sentiment-Analysis) | Natural Language Processing |
+| [Movie Recommendation System](https://github.com/ahadfaqih/Movie-Recommendation-System) | Recommendation Systems |
+| [House Price Prediction](https://github.com/ahadfaqih/House-Price-Prediction) | Machine Learning |
+| [Salon Database System](https://github.com/ahadfaqih/salon-database-management-system) | Database Engineering |
 
-> "Artificial Intelligence is the future, and the future is being built today."
+---
+
+## Professional Development
+
+- KAUST Academy — AI Specialization Project
+- Artificial Intelligence Association — Student Member
+- SDAIA — Artificial Intelligence and Data Protection Courses
+- DeepLearning.AI — Deep Learning Specialization
+- Tuwaiq Academy — Python Programming
+
+---
+
+## Current Focus
+
+- Generative AI Engineering
+- Large Language Model Applications
+- Retrieval-Augmented Generation (RAG)
+- Responsible and Privacy-Focused AI
+- Intelligent System Development
+
+---
+
+<div align="center">
+
+**Building intelligent solutions with purpose.**
+
+</div>
+
